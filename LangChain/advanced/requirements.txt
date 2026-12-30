@@ -1,0 +1,8 @@
+# 「高级用法」章节依赖
+# 本项目完整依赖清单统一维护在项目根目录，这里直接引用，避免两处版本不一致
+# 在项目根目录执行：python -m pip install -r requirements.txt
+# 在 advanced 目录执行：python -m pip install -r requirements.txt
+-r ../../requirements.txt
+
+# 该章 MCP（4 篇）连接真实 MCP 服务时按需额外安装：
+# python -m pip install "langchain[mcp]>=1.4.0"

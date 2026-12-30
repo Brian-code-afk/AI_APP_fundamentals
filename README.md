@@ -58,6 +58,7 @@
 
 ## ⚙️ 运行说明
 
+- 依赖清单见根目录 `requirements.txt`（按 `.venv` 实测版本锁定）；在新建环境里执行 `python -m pip install -r requirements.txt` 安装，再在项目根目录准备 `.env`。
 - 虚拟环境在 `.venv/`，在项目根目录执行 `.venv/Scripts/python.exe`（Windows）或先在 PyCharm 里选该解释器。
 - 根目录 `.env` 存放 `DEEPSEEK_API_KEY`；所有 Notebook 用 `load_dotenv(find_dotenv(usecwd=True))` 自动向上查找，代码格尽量自包含。
 - `.env`、`.venv/`、`_备份_DeepSeek明文key版/`、`*原版备份*.ipynb`、缓存目录均已加入 `.gitignore`，不进入 Git。
